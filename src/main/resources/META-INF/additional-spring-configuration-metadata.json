@@ -1,0 +1,32 @@
+{"properties": [
+  {
+    "name": "rsa.private-key",
+    "type": "java.lang.String",
+    "description": "A description for 'rsa.private-key'"
+  },
+  {
+    "name": "rsa.public-key",
+    "type": "java.lang.String",
+    "description": "A description for 'rsa.public-key'"
+  },
+  {
+    "name": "admin.email",
+    "type": "java.lang.String",
+    "description": "A description for 'admin.email'"
+  },
+  {
+    "name": "admin.password",
+    "type": "java.lang.String",
+    "description": "A description for 'admin.password'"
+  },
+  {
+    "name": "admin.first-name",
+    "type": "java.lang.String",
+    "description": "A description for 'admin.first-name'"
+  },
+  {
+    "name": "admin.last-name",
+    "type": "java.lang.String",
+    "description": "A description for 'admin.last-name'"
+  }
+]}
